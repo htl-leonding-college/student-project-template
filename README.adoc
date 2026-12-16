@@ -34,11 +34,20 @@ liegt am Ende in `openspec/changes/archive/`.
 
 == Ablauf
 
+Einmalig im Terminal, installiert die Skills für euren KI-Assistenten:
+
 [source,bash]
 ----
-openspec propose      # Vorhaben beschreiben -> proposal, specs, tasks
-openspec apply        # Aufgaben abarbeiten
-openspec archive      # Erledigtes archivieren = Meilensteinnachweis
+openspec init
+----
+
+Danach im KI-Assistenten (z. B. Claude Code):
+
+[source]
+----
+/openspec-propose          # Vorhaben beschreiben -> proposal, specs, tasks
+/openspec-apply-change     # Aufgaben abarbeiten
+/openspec-archive-change   # Erledigtes archivieren = Meilensteinnachweis
 ----
 
 [cols="1,2",options="header"]
